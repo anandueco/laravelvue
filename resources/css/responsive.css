@@ -1,0 +1,13 @@
+/* Mobile */
+@media (max-width: 576px) {
+    .header {
+        text-align: center;
+    }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .card-custom {
+        margin-bottom: 15px;
+    }
+}
