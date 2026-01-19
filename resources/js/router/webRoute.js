@@ -1,5 +1,5 @@
-import Home from '../components/home/Home.vue';
-import About from '../components/about/About.vue';
+import Home from '../pages/home/Home.vue';
+import About from '../pages/about/About.vue';
 
 export default [
     {
