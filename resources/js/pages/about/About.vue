@@ -1,22 +1,20 @@
 <template>
+  <Banner
+    title="Welcome to Our about page"
+    subtitle="We building......"
+  />
 
-    <Banner
-            title="Welcome to Our about page"
-            subtitle="We building......"
-        />
-        <AboutTableSection />
+  <AboutTableSection />
 </template>
 
-
-
 <script>
-import Banner from '../../sections/Banner.vue';
-import AboutTableSection from '../../sections/AboutTableSection.vue';
+import Banner from '../../sections/Banner.vue'
+import AboutTableSection from '../../sections/AboutTableSection.vue'
 
 export default {
-    components: {
-        Banner,
-        AboutTableSection,
-    },
-};
+  components: {
+    Banner,
+    AboutTableSection,
+  },
+}
 </script>
